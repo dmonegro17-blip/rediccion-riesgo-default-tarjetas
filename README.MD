@@ -27,8 +27,8 @@ Dataset público de Kaggle ([Credit Card Approval Prediction](https://www.kaggle
 
 | Modelo | AUC (test) | Recall (clase 1) | F1-score |
 |---|---|---|---|
-| Random Forest | 0.795 | 0.647 | 0.496 |
-| Árbol de Decisión | 0.731 | 0.647 | 0.391 |
+| Random Forest | 0.800 | 0.588 | 0.522 |
+| Árbol de Decisión | 0.712 | 0.490 | 0.490 |
 | Regresión Logística | 0.639 | 0.608 | 0.286 |
 
 Random Forest tiene el mejor poder de ranking, pero también la mayor brecha entre AUC train y test — el barrido de hiperparámetros mostró que, para este dataset, ninguna profundidad elimina esa brecha sin sacrificar la mayor parte de su ventaja sobre la regresión logística.
